@@ -1,0 +1,13 @@
+# Java
+/target
+*.iml
+.idea
+
+# Node
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+.env
